@@ -1,1 +1,4 @@
-# lanchonete-api
+/venv
+.venv/
+__pycache__/
+.pytest_cache/
